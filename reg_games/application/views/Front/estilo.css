@@ -1,0 +1,24 @@
+.lista ul
+{
+   padding-right:0px;
+   padding-left: 0px;
+   padding-bottom:0px;
+   padding-top: 0px;
+   margin-left: 0px;
+   list-style:none;
+}
+.lista li
+{
+   list-style-type: none;
+   display: inline;
+   padding-right: 5px;
+}
+
+h1 {
+    background-color: orange;
+}
+footer {
+	color: blue;
+	background-color: orange;
+}
+
